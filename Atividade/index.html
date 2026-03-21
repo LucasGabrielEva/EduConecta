@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta 
+        name="viewport" 
+        content="width=device-width, initial-scale=1.0"
+    >
+    <title>
+        EduConecta
+    </title>
+    <link 
+        rel="stylesheet" 
+        href="style.css"
+    >
+    <link 
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" 
+        rel="stylesheet"
+    >
+</head>
+<body>
+
+    <div class="device">
+        
+        <div class="status-bar">
+            <span class="time">
+                9:42
+            </span>
+            <div class="dynamic-island">
+            </div>
+            <div class="status-icons">
+                <svg 
+                    width="16" 
+                    height="16" 
+                    viewBox="0 0 24 24" 
+                    fill="none" 
+                    stroke="black" 
+                    stroke-width="2"
+                >
+                    <path d="M2 12h20M4 16h16M6 20h12M12 4v16"/>
+                </svg>
+                <svg 
+                    width="16" 
+                    height="16" 
+                    viewBox="0 0 24 24" 
+                    fill="black"
+                >
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5 11h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/>
+                </svg>
+            </div>
+        </div>
+
+        <div 
+            id="screen-login" 
+            class="screen active"
+        >
+            <div class="login-content">
+                <div class="logo-wrapper">
+                    <h1 class="brand-title">
+                        <span style="color:#0047AB;">
+                            EDU
+                        </span> 
+                        <span style="color:#333;">
+                            CONECTA
+                        </span>
+                    </h1>
+                    <p class="brand-subtitle">
+                        SERVIÇO DE CURSOS
+                    </p>
+                </div>
+
+                <form class="login-form">
+                    <div class="input-group">
+                        <label>
+                            Email
+                        </label>
+                        <input 
+                            type="email" 
+                            placeholder="Escreva seu e-mail"
+                        >
+                    </div>
+                    <div class="input-group">
+                        <label>
+                            Senha
+                        </label>
+                        <input 
+                            type="password" 
+                            placeholder="Escreva sua senha"
+                        >
+                    </div>
+                    <button 
+                        type="button" 
+                        class="btn-primary" 
+                        onclick="navigate('screen-home')"
+                    >
+                        Acessar
+                    </button>
+                </form>
+
+                <div class="social-login">
+                    <button class="social-btn">
+                        <img 
+                            src="https://cdn-icons-png.flaticon.com/512/3002/3002219.png" 
+                            alt="Google"
+                        >
+                    </button>
+                    <button class="social-btn">
+                        <img 
+                            src="https://cdn-icons-png.flaticon.com/512/5968/5968764.png" 
+                            alt="Facebook"
+                        >
+                    </button>
+                    <button class="social-btn">
+                        <img 
+                            src="https://cdn-icons-png.flaticon.com/512/0/747.png" 
+                            alt="Apple"
+                        >
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div 
+            id="screen-home" 
+            class="screen"
+        >
+            <div class="home-header">
+                <div class="header-top">
+                    <div 
+                        class="small-logo" 
+                        style="color:#0047AB; font-weight:bold; font-size:12px;"
+                    >
+                        EDU
+                        <span style="color:#333;">
+                            CONECTA
+                        </span>
+                    </div>
+                    <img 
+                        src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=100&q=80" 
+                        alt="User" 
+                        class="avatar-small" 
+                        onclick="navigate('screen-profile')"
+                    >
+                </div>
+                <div class="search-bar">
+                    <svg 
+                        width="18" 
+                        height="18" 
+                        viewBox="0 0 24 24" 
+                        fill="none" 
+                        stroke="#666" 
+                        stroke-width="2"
+                    >
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="Buscar" 
+                        onkeyup="filterByH3()"
+                    >
+                </div>
+            </div>
+
+            <div class="feed">
+                
+                <div class="card">
+                    <div class="card-image index-gradient">
+                        <h2>
+                            INDEX
+                        </h2>
+                        <p>
+                            A FEIRA DA INDÚSTRIA DA BAHIA
+                        </p>
+                    </div>
+                    <div class="card-body">
+                        <h3>
+                            Evento Index
+                        </h3>
+                        <p>
+                            Participe da Index Feira da Indústria da Bahia e descubra as últimas inovações e tecnologias que estão transformando o setor industrial.
+                        </p>
+                        <div class="card-footer">
+                            <button class="btn-secondary">
+                                <a href="./Event/evento.html" target="_blank" rel="noopener noreferrer">Inscreva-se</a>
+                            </button>
+                            <span class="dots">
+                                •••
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img 
+                            src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=400&q=80" 
+                            alt="Código"
+                        >
+                    </div>
+                    <div class="card-body">
+                        <h3>
+                            Curso de Desenvolvimento
+                        </h3>
+                        <p>
+                            Aprenda a criar sistemas robustos e escaláveis com nosso curso de desenvolvimento full-stack.
+                        </p>
+                        <div class="card-footer">
+                            <button class="btn-secondary">
+                                 <a href="./Event/evento.html" target="_blank" rel="noopener noreferrer">Inscreva-se</a>
+                            </button>
+                            <span class="dots">
+                                •••
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-image">
+                        <img 
+                            src="./assets/image/download.jpg" 
+                            alt="Escritorio"
+                        >
+                    </div>
+                    <div class="card-body">
+                        <h3>
+                            Vaga para Adminstração
+                        </h3>
+                        <p>
+                            Buscamos um profissional para Administração, responsável por gerenciar operações diárias, otimizar processos e garantir o bom funcionamento da empresa. Experiência em organização, planejamento e comunicação é essencial.
+                        </p>
+                        <div class="card-footer">
+                            <button class="btn-secondary">
+                                <a href="./Event/evento.html" target="_blank" rel="noopener noreferrer">Inscreva-se</a>
+                            </button>
+                            <span class="dots">
+                                •••
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div 
+            id="screen-profile" 
+            class="screen"
+        >
+            <button 
+                class="btn-back" 
+                onclick="navigate('screen-home')"
+            >
+                <svg 
+                    width="24" 
+                    height="24" 
+                    viewBox="0 0 24 24" 
+                    fill="none" 
+                    stroke="black" 
+                    stroke-width="2"
+                >
+                    <path d="M15 18l-6-6 6-6"/>
+                </svg>
+            </button>
+            
+            <div class="profile-header">
+                <img 
+                    src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=100&q=80" 
+                    alt="User" 
+                    class="avatar-large"
+                >
+                <h2 class="user-name">
+                    Nome do usuário
+                </h2>
+                <button class="btn-edit">
+                    Editar perfil
+                </button>
+            </div>
+
+            <div class="profile-info">
+                <h3 class="info-title">
+                    Suas informações 
+                    <svg 
+                        width="16" 
+                        height="16" 
+                        viewBox="0 0 24 24" 
+                        fill="none" 
+                        stroke="black" 
+                        stroke-width="2"
+                    >
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                </h3>
+                
+                <div class="info-grid">
+                    <div class="info-item">
+                        Nome
+                        <span class="required">
+                            *
+                        </span>
+                        <input type="text">
+                    </div>
+                    <div class="info-item">
+                        Sobrenome
+                    </div>
+                    <div class="info-item">
+                        E-mail
+                        <span class="required">
+                            *
+                        </span>
+                    </div>
+                    <div class="info-item">
+                        Gênero
+                        <span class="required">
+                            *
+                        </span>
+                    </div>
+                    <div class="info-item">
+                        Senha
+                        <span class="required">
+                            *
+                        </span>
+                    </div>
+                    <div class="info-item">
+                        Celular
+                    </div>
+                    <div class="info-item">
+                        CPF
+                        <span class="required">
+                            *
+                        </span>
+                    </div>
+                    <div class="info-item">
+                        Data de Nascimento
+                        <span class="required">
+                            *
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
